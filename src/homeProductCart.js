@@ -21,6 +21,21 @@ export const showProductContainer = (products) =>{
         productClone.querySelector(".productName").textContent = name;
          productClone.querySelector(".productImage").src = image;
           productClone.querySelector(".productImage").alt = name;
+
+          const detailUrl = `/product-detail.html?id=${id}`;
+          const productImage = productClone.querySelector(".productImage");
+          const imageLink = document.createElement("a");
+          imageLink.href = detailUrl;
+          imageLink.className = "product-detail-link";
+          productImage.parentNode.insertBefore(imageLink, productImage);
+          imageLink.appendChild(productImage);
+
+          const productName = productClone.querySelector(".productName");
+          const nameLink = document.createElement("a");
+          nameLink.href = detailUrl;
+          nameLink.className = "product-detail-link";
+          productName.parentNode.insertBefore(nameLink, productName);
+          nameLink.appendChild(productName);
            productClone.querySelector(".productDescription").textContent = description;
             productClone.querySelector(".productStock").textContent = stock;
              productClone.querySelector(".category").textContent = category;

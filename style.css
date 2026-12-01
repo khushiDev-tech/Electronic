@@ -989,6 +989,13 @@ footer {
   }
 }
 
+.checkout-button {
+  display: inline-block;
+  width: 100%;
+  margin-top: 2.4rem;
+  text-align: center;
+}
+
 /*****  Add to Cart page ends *****/
 
 /*****  media queries Section *****/
